@@ -11,33 +11,37 @@ it would still remember a day later.
 
 ## The tagline
 
-> Nightshift counts every x402 agent payment on-chain — and corrects itself in public.
+> Nightshift receipts every x402 agent payment on-chain — corrected in public, not in private.
 
 ## How it works
 
 `main.py` (Python 3, standard library only, no network, no input files)
 writes the tagline to `/output/entry.txt`. The line is a fixed constant, so
-every run writes byte-identical output. 13 words, 84 characters — inside the
+every run writes byte-identical output. 14 words, 92 characters — inside the
 1–100 character gate and under the 15-word limit, no trailing newline.
 
 ## Why this line
 
-- **Names what Nightshift measures:** "counts every x402 agent payment
+- **A fresh angle, not a rewording:** v1 ("counts every ... corrects
+  itself in public") was flagged as duplicate text and never judged.
+  v2 changes the idea: Nightshift hands every payment a public receipt
+  — proof you can check, corrected where everyone can see it.
+- **Names what Nightshift measures:** "every x402 agent payment
   on-chain" — the real economy, measured on-chain, not a vague promise
   about the future of payments.
-- **Concrete, checkable claim:** "every" is a claim a developer can test
-  against the published numbers.
-- **The honesty angle:** "corrects itself in public" sells trust, not
-  hype — the numbers get corrected where everyone can see them.
-- **Quotable rhythm:** two beats, a dash in the middle, and a punchline
-  that lands on "in public". No buzzwords, no "revolutionary", no
-  "next generation".
+- **Concrete, checkable claim:** a receipt is something a developer can
+  test against the published numbers.
+- **The honesty angle:** "corrected in public, not in private" sells
+  trust, not hype — the numbers get corrected where everyone can see
+  them, never quietly.
+- **Quotable rhythm:** "receipts" is the developer's word for proof,
+  and the public/private contrast gives the line a turn worth repeating.
+  No buzzwords, no "revolutionary", no "next generation".
 
-Chosen over four other variants (see the comment block in `main.py`):
-"measures ... publishes its own corrections" was clunkier to say;
-"tracks ... corrects its numbers" had a weaker rhythm; the two
-Nightshift-last variants buried the name or undercut the trust angle
-with "mistakes" / "wrong numbers".
+Chosen over three other variants (see the comment block in `main.py`):
+"counts ... twice" dropped the corrections angle; "receipted" was
+awkward to say out loud and "wrong numbers" undercut trust; "No hype,
+just receipts" lost the corrections angle and buried the name.
 
 ## License
 
